@@ -22,6 +22,8 @@ pub type FilePerm = axfs_vfs::VfsNodePerm;
 
 /// An opened file object, with open permissions and a cursor.
 pub struct File {
+    #[cfg(feature = "trace")]
+    file_id: u64,
     node: WithCap<VfsNodeRef>,
     is_append: bool,
     offset: u64,
@@ -30,6 +32,8 @@ pub struct File {
 /// An opened directory object, with open permissions and a cursor for
 /// [`read_dir`](Directory::read_dir).
 pub struct Directory {
+    #[cfg(feature = "trace")]
+    path: alloc::string::String,
     node: WithCap<VfsNodeRef>,
     entry_idx: usize,
 }
@@ -122,7 +126,8 @@ impl File {
         self.node.access_or_err(cap, AxError::PermissionDenied)
     }
 
-    fn _open_at(dir: Option<&VfsNodeRef>, path: &str, opts: &OpenOptions) -> AxResult<Self> {
+    fn _open_at(parent: Option<&Directory>, path: &str, opts: &OpenOptions) -> AxResult<Self> {
+        let dir = parent.map(|d| d.access_at(path)).transpose()?.flatten();
         debug!("open file: {} {:?}", path, opts);
         if !opts.is_valid() {
             return ax_err!(InvalidInput);
@@ -165,6 +170,8 @@ impl File {
         Ok(Self {
             node: WithCap::new(node, access_cap),
             is_append: opts.append,
+            #[cfg(feature = "trace")]
+            file_id: crate::trace::file_id(&Directory::trace_path(parent, path)),
             offset: 0,
         })
     }
@@ -186,8 +193,7 @@ impl File {
     ///
     /// After the read, the cursor will be advanced by the number of bytes read.
     pub fn read(&mut self, buf: &mut [u8]) -> AxResult<usize> {
-        let node = self.access_node(Cap::READ)?;
-        let read_len = node.read_at(self.offset, buf)?;
+        let read_len = self.read_at(self.offset, buf)?;
         self.offset += read_len as u64;
         Ok(read_len)
     }
@@ -196,9 +202,12 @@ impl File {
     ///
     /// It does not update the file cursor.
     pub fn read_at(&self, offset: u64, buf: &mut [u8]) -> AxResult<usize> {
-        let node = self.access_node(Cap::READ)?;
-        let read_len = node.read_at(offset, buf)?;
-        Ok(read_len)
+        let result = self
+            .access_node(Cap::READ)
+            .and_then(|node| node.read_at(offset, buf));
+        #[cfg(feature = "trace")]
+        crate::trace::record(self.file_id, offset, buf.len(), result);
+        result
     }
 
     /// Writes the file at the current position. Returns the number of bytes
@@ -255,11 +264,20 @@ impl File {
 }
 
 impl Directory {
+    #[cfg(feature = "trace")]
+    fn trace_path(parent: Option<&Directory>, path: &str) -> alloc::string::String {
+        if let Some(dir) = parent.filter(|_| !path.starts_with('/')) {
+            return axfs_vfs::path::canonicalize(&alloc::format!("{}/{path}", dir.path));
+        }
+        crate::root::absolute_path(path).unwrap_or_else(|_| path.into())
+    }
+
     fn access_node(&self, cap: Cap) -> AxResult<&VfsNodeRef> {
         self.node.access_or_err(cap, AxError::PermissionDenied)
     }
 
-    fn _open_dir_at(dir: Option<&VfsNodeRef>, path: &str, opts: &OpenOptions) -> AxResult<Self> {
+    fn _open_dir_at(parent: Option<&Directory>, path: &str, opts: &OpenOptions) -> AxResult<Self> {
+        let dir = parent.map(|d| d.access_at(path)).transpose()?.flatten();
         debug!("open dir: {}", path);
         if !opts.read {
             return ax_err!(InvalidInput);
@@ -282,6 +300,8 @@ impl Directory {
         Ok(Self {
             node: WithCap::new(node, access_cap),
             entry_idx: 0,
+            #[cfg(feature = "trace")]
+            path: Self::trace_path(parent, path),
         })
     }
 
@@ -302,13 +322,13 @@ impl Directory {
     /// Opens a directory at the path relative to this directory. Returns a
     /// [`Directory`] object.
     pub fn open_dir_at(&self, path: &str, opts: &OpenOptions) -> AxResult<Self> {
-        Self::_open_dir_at(self.access_at(path)?, path, opts)
+        Self::_open_dir_at(Some(self), path, opts)
     }
 
     /// Opens a file at the path relative to this directory. Returns a [`File`]
     /// object.
     pub fn open_file_at(&self, path: &str, opts: &OpenOptions) -> AxResult<File> {
-        File::_open_at(self.access_at(path)?, path, opts)
+        File::_open_at(Some(self), path, opts)
     }
 
     /// Creates an empty file at the path relative to this directory.

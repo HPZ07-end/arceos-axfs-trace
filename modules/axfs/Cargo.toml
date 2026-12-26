@@ -17,6 +17,7 @@ sysfs = ["dep:axfs_ramfs"]
 fatfs = ["dep:fatfs"]
 myfs = ["dep:crate_interface"]
 use-ramdisk = []
+trace = []
 
 default = ["devfs", "ramfs", "fatfs", "procfs", "sysfs"]
 

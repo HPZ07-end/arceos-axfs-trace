@@ -3,6 +3,7 @@
 //! It provides unified filesystem operations for various filesystems.
 //!
 //! # Cargo Features
+//! - `trace`: Collect bounded logical reads and analyze their locality.
 //!
 //! - `fatfs`: Use [FAT] as the main filesystem and mount it on `/`. This feature
 //!   is **enabled** by default.
@@ -32,6 +33,8 @@ mod root;
 
 pub mod api;
 pub mod fops;
+#[cfg(feature = "trace")]
+pub mod trace;
 
 use axdriver::{AxDeviceContainer, prelude::*};
 
