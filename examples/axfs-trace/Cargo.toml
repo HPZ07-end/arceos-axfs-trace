@@ -1,0 +1,16 @@
+[package]
+name = "arceos-axfs-trace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+axstd = { workspace = true, optional = true, features = ["alloc", "fs"] }
+axfs = { workspace = true, features = ["trace"] }
+
+[[bin]]
+name = "arceos-axfs-trace"
+path = "src/main.rs"
+required-features = ["axstd"]
+test = false
+bench = false

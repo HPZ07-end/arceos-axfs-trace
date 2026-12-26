@@ -5,7 +5,8 @@ include scripts/make/cargo.mk
 ifeq ($(APP_TYPE), c)
   include scripts/make/build_c.mk
 else
-  rust_package := $(shell cat $(APP)/Cargo.toml | sed -n 's/^name = "\([a-z0-9A-Z_\-]*\)"/\1/p')
+  # A manifest may also declare names under [[bin]] or [[test]].
+  rust_package := $(shell sed -n '/^\[package\]/,/^\[/{s/^name = "\([a-z0-9A-Z_\-]*\)"/\1/p;}' $(APP)/Cargo.toml)
   rust_elf := $(TARGET_DIR)/$(TARGET)/$(MODE)/$(rust_package)
 endif
 
