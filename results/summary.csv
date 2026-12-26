@@ -1,0 +1,3 @@
+request_B,pairs,reads,actual_B,median_off_ns,median_on_ns,overhead_pct
+512,6,128,65536,1388890750.0,1432267550.0,3.123
+4096,6,128,65536,1586740950.0,1342139000.0,-15.415
