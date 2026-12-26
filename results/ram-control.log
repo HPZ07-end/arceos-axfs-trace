@@ -1,0 +1,78 @@
+   Compiling log v0.4.29
+   Compiling bitflags v2.11.1
+   Compiling cfg-if v1.0.4
+   Compiling bit_field v0.10.3
+   Compiling const_fn v0.4.12
+   Compiling x86 v0.52.0
+   Compiling bitflags v1.3.2
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+   Compiling volatile v0.4.6
+   Compiling memory_addr v0.4.1
+   Compiling percpu v0.4.0
+   Compiling byteorder v1.5.0
+   Compiling lazyinit v0.2.2
+   Compiling axerrno v0.2.2
+   Compiling linkme v0.3.36
+   Compiling heapless v0.8.0
+   Compiling zerocopy v0.8.48
+   Compiling static_assertions v1.1.0
+   Compiling raw-cpuid v10.7.0
+   Compiling scopeguard v1.2.0
+   Compiling stable_deref_trait v1.2.1
+   Compiling const-str v1.1.0
+   Compiling kernel_guard v0.2.0
+   Compiling strum v0.27.2
+   Compiling percpu_macros v0.4.0
+   Compiling thiserror v2.0.18
+   Compiling bitmaps v3.2.1
+   Compiling linked_list_r4l v0.3.0
+   Compiling timer_list v0.1.0
+   Compiling hash32 v0.3.1
+   Compiling lock_api v0.4.14
+   Compiling axdriver_base v0.2.0
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+   Compiling axio v0.2.1
+   Compiling axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axns)
+   Compiling cap_access v0.1.0
+   Compiling kspin v0.2.0
+   Compiling spin v0.9.8
+   Compiling axsched v0.3.1
+   Compiling axdriver_block v0.2.0
+   Compiling fatfs v0.4.0 (https://github.com/rafalh/rust-fatfs?rev=4eccb50#4eccb50d)
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+   Compiling cpumask v0.1.0
+   Compiling axerrno v0.1.2
+   Compiling axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axlog)
+   Compiling axplat v0.4.2
+   Compiling axfs_vfs v0.1.2
+   Compiling x86_64 v0.15.4
+   Compiling axfs_devfs v0.1.2
+   Compiling axfs_ramfs v0.1.2
+   Compiling page_table_entry v0.6.1
+   Compiling axcpu v0.3.1
+   Compiling safe-mmio v0.3.0
+   Compiling virtio-drivers v0.13.0
+   Compiling axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+   Compiling axdriver_pci v0.2.0
+   Compiling axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+    Finished `release` profile [optimized] target(s) in 37.64s
+     Running tests/trace_bench.rs (target/release/deps/trace_bench-06200b2587e74adc)
+
+running 1 test
+RAM,0,32768,1669101,3464204
+RAM,1,32768,1811166,2627438
+RAM,2,32768,1690063,2184730
+RAM,3,32768,1487417,2232147
+RAM,4,32768,1549968,2138163
+RAM,5,32768,1465945,2185038
+RAM,6,32768,1512781,2248659
+RAM,7,32768,1493780,2157857
+RAM,8,32768,1455411,2153946
+RAM,9,32768,1484791,2170486
+RAM,10,32768,1462601,2189480
+RAM,11,32768,1604766,2219915
+test fat_ramdisk_control ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.19s
+
