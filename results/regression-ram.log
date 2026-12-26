@@ -1,0 +1,33 @@
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 18.88s
+     Running unittests src/lib.rs (target/debug/deps/axfs-6f4e8c09876a7492)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/test_fatfs.rs (target/debug/deps/test_fatfs-e976fd570d4a2c3b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_ramfs.rs (target/debug/deps/test_ramfs-504395c7de212945)
+
+running 1 test
+test test_ramfs ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.02s
+
+     Running tests/test_trace.rs (target/debug/deps/test_trace-9e2bde4731b05527)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests axfs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
