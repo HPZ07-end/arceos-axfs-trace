@@ -1,0 +1,22 @@
+target/axfs-run/fw.bin: OK
+make: Warning: File 'scripts/make/build.mk' has modification time 30 s in the future
+[37maxconfig-gen[0m [90mconfigs/defconfig.toml /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/axplat-riscv64-qemu-virt-0.4.1/axconfig.toml  -w arch=riscv64 -w platform=riscv64-qemu-virt -o "/mnt/e/OS/arceos-axfs-trace/.axconfig.toml" -c "/mnt/e/OS/arceos-axfs-trace/.axconfig.toml"[0m
+    [92;1mBuilding[0m App: shell, Arch: riscv64, Platform: riscv64-qemu-virt, App type: rust
+[37mcargo -C examples/shell build[0m [90m-Z unstable-options --target riscv64gc-unknown-none-elf --target-dir /mnt/e/OS/arceos-axfs-trace/target --release  --features "axstd/defplat axstd/log-level-warn"[0m
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+   Compiling axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+   Compiling axmm v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axmm)
+   Compiling axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+   Compiling axruntime v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axruntime)
+   Compiling axfeat v0.2.0 (/mnt/e/OS/arceos-axfs-trace/api/axfeat)
+   Compiling arceos_api v0.2.0 (/mnt/e/OS/arceos-axfs-trace/api/arceos_api)
+   Compiling axstd v0.2.0 (/mnt/e/OS/arceos-axfs-trace/ulib/axstd)
+   Compiling arceos-shell v0.1.0 (/mnt/e/OS/arceos-axfs-trace/examples/shell)
+    Finished `release` profile [optimized] target(s) in 44.20s
+[37mrust-objcopy --binary-architecture=riscv64[0m [90mexamples/shell/shell_riscv64-qemu-virt.elf --strip-all -O binary examples/shell/shell_riscv64-qemu-virt.bin[0m
+make: warning:  Clock skew detected.  Your build may be incomplete.
+qemu-fat-write PASS
+qemu-fat-reboot PASS

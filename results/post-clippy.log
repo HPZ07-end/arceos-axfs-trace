@@ -1,0 +1,9 @@
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+    Checking axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axns)
+    Checking axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axlog)
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+    Checking axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+    Checking axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+    Checking axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 32.92s

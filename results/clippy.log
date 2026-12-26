@@ -1,0 +1,150 @@
+    Checking log v0.4.29
+    Checking bitflags v2.11.1
+    Checking cfg-if v1.0.4
+    Checking bit_field v0.10.3
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+    Checking bitflags v1.3.2
+    Checking volatile v0.4.6
+    Checking memory_addr v0.4.1
+    Checking byteorder v1.5.0
+    Checking lazyinit v0.2.2
+    Checking stable_deref_trait v1.2.1
+    Checking static_assertions v1.1.0
+    Checking scopeguard v1.2.0
+    Checking const-str v1.1.0
+    Checking raw-cpuid v10.7.0
+    Checking linked_list_r4l v0.3.0
+    Checking bitmaps v3.2.1
+    Checking timer_list v0.1.0
+    Checking axdriver_base v0.2.0
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+    Checking fatfs v0.4.0 (https://github.com/rafalh/rust-fatfs?rev=4eccb50#4eccb50d)
+    Checking cap_access v0.1.0
+    Checking x86_64 v0.15.4
+    Checking kernel_guard v0.2.0
+    Checking strum v0.27.2
+    Checking linkme v0.3.36
+    Checking zerocopy v0.8.48
+    Checking axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axns)
+    Checking hash32 v0.3.1
+    Checking thiserror v2.0.18
+    Checking lock_api v0.4.14
+    Checking axdriver_block v0.2.0
+    Checking axsched v0.3.1
+    Checking heapless v0.8.0
+    Checking axerrno v0.2.2
+    Checking kspin v0.2.0
+    Checking spin v0.9.8
+    Checking cpumask v0.1.0
+    Checking axplat v0.4.2
+    Checking axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axlog)
+    Checking axerrno v0.1.2
+    Checking x86 v0.52.0
+    Checking axfs_vfs v0.1.2
+    Checking axio v0.2.1
+    Checking axfs_ramfs v0.1.2
+    Checking axfs_devfs v0.1.2
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+    Checking page_table_entry v0.6.1
+    Checking percpu v0.4.0
+    Checking axcpu v0.3.1
+    Checking safe-mmio v0.3.0
+    Checking virtio-drivers v0.13.0
+    Checking axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+    Checking axdriver_pci v0.2.0
+    Checking axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+    Checking axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fs/fatfs.rs:133:9
+    |
+133 |         debug!("lookup at fatfs: {}", path);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+    = note: `-D clippy::uninlined-format-args` implied by `-D warnings`
+    = help: to override `-D warnings` add `#[allow(clippy::uninlined_format_args)]`
+help: change this to
+    |
+133 -         debug!("lookup at fatfs: {}", path);
+133 +         debug!("lookup at fatfs: {path}");
+    |
+
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fs/fatfs.rs:153:9
+    |
+153 |         debug!("create {:?} at fatfs: {}", ty, path);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+help: change this to
+    |
+153 -         debug!("create {:?} at fatfs: {}", ty, path);
+153 +         debug!("create {ty:?} at fatfs: {path}");
+    |
+
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fs/fatfs.rs:176:9
+    |
+176 |         debug!("remove at fatfs: {}", path);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+help: change this to
+    |
+176 -         debug!("remove at fatfs: {}", path);
+176 +         debug!("remove at fatfs: {path}");
+    |
+
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fs/fatfs.rs:208:9
+    |
+208 | /         debug!(
+209 | |             "rename at fatfs, src_path: {}, dst_path: {}",
+210 | |             src_path, dst_path
+211 | |         );
+    | |_________^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+
+error: variables can be used directly in the `format!` string
+  --> modules/axfs/src/root.rs:80:9
+   |
+80 |         debug!("lookup at root: {}", path);
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+help: change this to
+   |
+80 -         debug!("lookup at root: {}", path);
+80 +         debug!("lookup at root: {path}");
+   |
+
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fops.rs:131:9
+    |
+131 |         debug!("open file: {} {:?}", path, opts);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+help: change this to
+    |
+131 -         debug!("open file: {} {:?}", path, opts);
+131 +         debug!("open file: {path} {opts:?}");
+    |
+
+error: variables can be used directly in the `format!` string
+   --> modules/axfs/src/fops.rs:281:9
+    |
+281 |         debug!("open dir: {}", path);
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = help: for further information visit https://rust-lang.github.io/rust-clippy/master/index.html#uninlined_format_args
+help: change this to
+    |
+281 -         debug!("open dir: {}", path);
+281 +         debug!("open dir: {path}");
+    |
+
+error: could not compile `axfs` (lib) due to 7 previous errors
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `axfs` (lib test) due to 7 previous errors
