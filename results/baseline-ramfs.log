@@ -1,0 +1,104 @@
+   Compiling proc-macro2 v1.0.106
+   Compiling rustversion v1.0.22
+   Compiling const_fn v0.4.12
+   Compiling linkme-impl v0.3.36
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+   Compiling axerrno v0.2.2
+   Compiling linkme v0.3.36
+   Compiling percpu v0.4.0
+   Compiling heapless v0.8.0
+   Compiling zerocopy v0.8.48
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+   Compiling axio v0.2.1
+   Compiling quote v1.0.45
+   Compiling syn v2.0.117
+   Compiling x86_64 v0.15.4
+   Compiling page_table_entry v0.6.1
+   Compiling clap_derive v4.6.1
+   Compiling crate_interface v0.3.0
+   Compiling strum_macros v0.27.2
+   Compiling percpu_macros v0.4.0
+   Compiling axplat-macros v0.2.0
+   Compiling zerocopy-derive v0.8.48
+   Compiling thiserror-impl v2.0.18
+   Compiling enumn v0.1.14
+   Compiling kernel_guard v0.2.0
+   Compiling axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axns)
+   Compiling kspin v0.2.0
+   Compiling axplat v0.4.2
+   Compiling axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axlog)
+   Compiling axcpu v0.3.1
+   Compiling thiserror v2.0.18
+   Compiling strum v0.27.2
+   Compiling clap v4.6.1
+   Compiling axconfig-gen v0.2.1
+   Compiling axerrno v0.1.2
+   Compiling axfs_vfs v0.1.2
+   Compiling axfs_ramfs v0.1.2
+   Compiling axfs_devfs v0.1.2
+   Compiling axconfig-macros v0.2.1
+   Compiling safe-mmio v0.3.0
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+   Compiling virtio-drivers v0.13.0
+   Compiling axdriver_pci v0.2.0
+   Compiling axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+   Compiling axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 52.42s
+     Running unittests src/lib.rs (target/debug/deps/axfs-6f4e8c09876a7492)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_fatfs.rs (target/debug/deps/test_fatfs-e976fd570d4a2c3b)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/test_ramfs.rs (target/debug/deps/test_ramfs-504395c7de212945)
+
+running 1 test
+Testing ramfs ...
+read and write file "///very/long//.././long//./path/./test.txt":
+Rust is cool!
+Rust is cool!
+Hello, world!
+Rust is cool!
+Hello, world!
+new line
+test_read_write_file() OK!
+list directory "/././//./":
+   dev
+   long.txt
+   proc
+   short.txt
+   sys
+   tmp
+   very
+   very-long-dir-name
+test_read_dir() OK!
+test permission "./short.txt":
+test_file_permisson() OK!
+test create file "././/very-long-dir-name/..///new-file.txt":
+dirents = ["dev", "long.txt", "new-file.txt", "proc", "short.txt", "sys", "tmp", "very", "very-long-dir-name"]
+test create dir "///././/very//.//long/./new-dir":
+dirents = ["new-dir", "path"]
+test_create_file_dir() OK!
+test remove file "//very-long-dir-name/..///new-file.txt":
+test remove dir "very//.//long/../long/.//./new-dir////":
+test_remove_file_dir() OK!
+metadata of "/dev": Metadata { file_type: Dir, is_dir: true, is_file: false, permissions: VfsNodePerm(OWNER_READ | OWNER_WRITE | OWNER_EXEC | GROUP_READ | GROUP_EXEC | OTHER_READ | OTHER_EXEC), .. }
+metadata of ".//.///././/./dev///.///./foo//././bar": Metadata { file_type: CharDevice, is_dir: false, is_file: false, permissions: VfsNodePerm(OWNER_READ | OWNER_WRITE | GROUP_READ | GROUP_WRITE | OTHER_READ | OTHER_WRITE), .. }
+test_devfs_ramfs() OK!
+test test_ramfs ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+   Doc-tests axfs
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

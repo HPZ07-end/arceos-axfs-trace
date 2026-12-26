@@ -1,0 +1,130 @@
+target/axfs-run/fw.bin: OK
+    [92;1mCreating[0m FAT32 disk image "target/axfs-run/shell.img" ...
+64+0 records in
+64+0 records out
+67108864 bytes (67 MB, 64 MiB) copied, 1.67816 s, 40.0 MB/s
+mkfs.fat 4.1 (2017-01-24)
+[37maxconfig-gen[0m [90mconfigs/defconfig.toml /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/axplat-riscv64-qemu-virt-0.4.1/axconfig.toml  -w arch=riscv64 -w platform=riscv64-qemu-virt -o "/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/.axconfig.toml"[0m
+    [92;1mBuilding[0m App: shell, Arch: riscv64, Platform: riscv64-qemu-virt, App type: rust
+[37mcargo -C examples/shell build[0m [90m-Z unstable-options --target riscv64gc-unknown-none-elf --target-dir /mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/target --release  --features "axstd/defplat axstd/log-level-warn"[0m
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.45
+   Compiling unicode-ident v1.0.24
+   Compiling heck v0.5.0
+   Compiling log v0.4.29
+   Compiling bitflags v2.11.1
+   Compiling utf8parse v0.2.2
+   Compiling anstyle v1.0.14
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling colorchoice v1.0.5
+   Compiling anstyle-query v1.1.5
+   Compiling cfg-if v1.0.4
+   Compiling equivalent v1.0.2
+   Compiling strsim v0.11.1
+   Compiling clap_lex v1.1.0
+   Compiling hashbrown v0.17.0
+   Compiling winnow v0.7.15
+   Compiling toml_datetime v0.6.11
+   Compiling toml_write v0.1.2
+   Compiling axerrno v0.2.2
+   Compiling memory_addr v0.4.1
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axconfig)
+   Compiling paste v1.0.15
+   Compiling syn v1.0.109
+   Compiling anstyle-parse v1.0.0
+   Compiling rustversion v1.0.22
+   Compiling linkme-impl v0.3.36
+   Compiling embedded-hal v1.0.0
+   Compiling riscv-types v0.1.0
+   Compiling unicode-width v0.1.14
+   Compiling base64 v0.13.1
+   Compiling linkme v0.3.36
+   Compiling critical-section v1.2.0
+   Compiling page_table_entry v0.6.1
+   Compiling bit_field v0.10.3
+   Compiling const-default v1.0.0
+   Compiling const-str v1.1.0
+   Compiling sbi-spec v0.0.7
+   Compiling anstream v1.0.0
+   Compiling indexmap v2.14.0
+   Compiling bitmap-allocator v0.2.1
+   Compiling byteorder v1.5.0
+   Compiling percpu v0.4.0
+   Compiling axplat-riscv64-qemu-virt v0.4.1
+   Compiling heapless v0.8.0
+   Compiling autocfg v1.5.0
+   Compiling zerocopy v0.8.48
+   Compiling static_assertions v1.1.0
+   Compiling sbi-rt v0.0.3
+   Compiling thiserror v2.0.18
+   Compiling stable_deref_trait v1.2.1
+   Compiling bitmaps v3.2.1
+   Compiling arrayvec v0.7.6
+   Compiling clap_builder v4.6.0
+   Compiling hash32 v0.3.1
+   Compiling lazyinit v0.2.2
+   Compiling scopeguard v1.2.0
+   Compiling axdriver_base v0.2.0
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axdriver)
+   Compiling memory_set v0.4.1
+   Compiling fatfs v0.4.0 (https://github.com/rafalh/rust-fatfs?rev=4eccb50#4eccb50d)
+   Compiling cap_access v0.1.0
+   Compiling toml_edit v0.22.27
+   Compiling lock_api v0.4.14
+   Compiling num-traits v0.2.19
+   Compiling axio v0.2.1
+   Compiling axdriver_block v0.2.0
+   Compiling spin v0.9.8
+   Compiling syn v2.0.117
+   Compiling chrono v0.4.44
+   Compiling svgbobdoc v0.3.0
+   Compiling rlsf v0.2.2
+   Compiling clap_derive v4.6.1
+   Compiling strum_macros v0.27.2
+   Compiling crate_interface v0.3.0
+   Compiling riscv-macros v0.4.0
+   Compiling axplat-macros v0.2.0
+   Compiling percpu_macros v0.4.0
+   Compiling zerocopy-derive v0.8.48
+   Compiling thiserror-impl v2.0.18
+   Compiling enumn v0.1.14
+   Compiling ctor_bare_macros v0.2.1
+   Compiling axallocator v0.2.0
+   Compiling ctor_bare v0.2.1
+   Compiling kernel_guard v0.2.0
+   Compiling axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axns)
+   Compiling riscv v0.16.0
+   Compiling kspin v0.2.0
+   Compiling axplat v0.4.2
+   Compiling axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axlog)
+   Compiling axcpu v0.3.1
+   Compiling page_table_multiarch v0.6.1
+   Compiling clap v4.6.1
+   Compiling strum v0.27.2
+   Compiling axconfig-gen v0.2.1
+   Compiling axerrno v0.1.2
+   Compiling axalloc v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axalloc)
+   Compiling axfs_vfs v0.1.2
+   Compiling axfs_ramfs v0.1.2
+   Compiling axfs_devfs v0.1.2
+   Compiling axconfig-macros v0.2.1
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axhal)
+   Compiling safe-mmio v0.3.0
+   Compiling virtio-drivers v0.13.0
+   Compiling axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axtask)
+   Compiling axmm v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axmm)
+   Compiling axdriver_pci v0.2.0
+   Compiling axdriver_virtio v0.2.0
+   Compiling axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axsync)
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axfs)
+   Compiling axruntime v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/modules/axruntime)
+   Compiling axfeat v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/api/axfeat)
+   Compiling arceos_api v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/api/arceos_api)
+   Compiling axstd v0.2.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/ulib/axstd)
+   Compiling arceos-shell v0.1.0 (/mnt/e/OS/arceos-axfs-trace/target/axfs-run/original/examples/shell)
+    Finished `release` profile [optimized] target(s) in 58.20s
+make: Warning: File 'examples/shell/shell_riscv64-qemu-virt.elf' has modification time 135 s in the future
+[37mrust-objcopy --binary-architecture=riscv64[0m [90mexamples/shell/shell_riscv64-qemu-virt.elf --strip-all -O binary examples/shell/shell_riscv64-qemu-virt.bin[0m
+make: warning:  Clock skew detected.  Your build may be incomplete.
+qemu-fat-write PASS
+qemu-fat-reboot PASS

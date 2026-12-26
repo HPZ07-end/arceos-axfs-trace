@@ -1,0 +1,370 @@
+    Updating crates.io index
+    Updating git repository `https://github.com/rafalh/rust-fatfs`
+    Updating git repository `https://github.com/rcore-os/smoltcp.git`
+ Downloading crates ...
+  Downloaded android_system_properties v0.1.5
+  Downloaded axerrno v0.2.2
+  Downloaded arm_pl031 v0.2.1
+  Downloaded axfs_vfs v0.1.2
+  Downloaded axerrno v0.1.2
+  Downloaded axplat-aarch64-qemu-virt v0.4.1
+  Downloaded ax_slab_allocator v0.4.0
+  Downloaded axdriver_base v0.2.0
+  Downloaded axdriver_virtio v0.2.0
+  Downloaded axdriver_block v0.2.0
+  Downloaded arm-targets v0.4.1
+  Downloaded axconfig-macros v0.2.1
+  Downloaded leb128fmt v0.1.0
+  Downloaded axplat v0.4.2
+  Downloaded axdriver_display v0.2.0
+  Downloaded axfs_ramfs v0.1.2
+  Downloaded axallocator v0.2.0
+  Downloaded axplat-arm-qemu-virt v0.4.2
+  Downloaded axplat-loongarch64-qemu-virt v0.4.2
+  Downloaded axplat-riscv64-qemu-virt v0.4.1
+  Downloaded axsched v0.3.1
+  Downloaded axplat-macros v0.2.0
+  Downloaded axplat-aarch64-phytium-pi v0.4.1
+  Downloaded axfs_devfs v0.1.2
+  Downloaded const-default v1.0.0
+  Downloaded axdriver_net v0.2.0
+  Downloaded axplat-aarch64-raspi v0.4.1
+  Downloaded defmt v0.3.100
+  Downloaded hash32 v0.3.1
+  Downloaded dw_apb_uart v0.1.0
+  Downloaded bit v0.1.1
+  Downloaded axplat-arm-peripherals v0.1.2
+  Downloaded arm_pl011 v0.1.0
+  Downloaded axdriver_pci v0.2.0
+  Downloaded axio v0.2.1
+  Downloaded flatten_objects v0.2.4
+  Downloaded bit_field v0.10.3
+  Downloaded int_ratio v0.1.2
+  Downloaded bitmap-allocator v0.2.1
+  Downloaded enumn v0.1.14
+  Downloaded linked_list_r4l v0.3.0
+  Downloaded iana-time-zone-haiku v0.1.2
+  Downloaded cpufeatures v0.3.0
+  Downloaded defmt-parser v1.0.0
+  Downloaded buddy_system_allocator v0.12.0
+  Downloaded id-arena v2.3.0
+  Downloaded memory_addr v0.4.1
+  Downloaded cpumask v0.1.0
+  Downloaded ctor_bare_macros v0.2.1
+  Downloaded cap_access v0.1.0
+  Downloaded page_table_entry v0.6.1
+  Downloaded riscv-macros v0.4.0
+  Downloaded kernel_guard v0.2.0
+  Downloaded percpu v0.4.0
+  Downloaded arbitrary-int v1.3.0
+  Downloaded once_cell_polyfill v1.70.2
+  Downloaded anstyle-wincon v3.0.11
+  Downloaded handler_table v0.1.2
+  Downloaded ctor_bare v0.2.1
+  Downloaded either v1.15.0
+  Downloaded byteorder v1.5.0
+  Downloaded cexpr v0.6.0
+  Downloaded foldhash v0.1.5
+  Downloaded defmt-macros v1.0.1
+  Downloaded glob v0.3.3
+  Downloaded critical-section v1.2.0
+  Downloaded find-msvc-tools v0.1.9
+  Downloaded proc-macro-error-attr2 v2.0.0
+  Downloaded iana-time-zone v0.1.65
+  Downloaded axplat-x86-pc v0.4.1
+  Downloaded chacha20 v0.10.0
+  Downloaded enum_dispatch v0.3.13
+  Downloaded base64 v0.13.1
+  Downloaded ns16550a v0.5.0
+  Downloaded percpu_macros v0.4.0
+  Downloaded page_table_multiarch v0.6.1
+  Downloaded linkme-impl v0.3.36
+  Downloaded getrandom v0.4.2
+  Downloaded memory_set v0.4.1
+  Downloaded aarch64-cpu v11.2.0
+  Downloaded heapless v0.8.0
+  Downloaded bumpalo v3.20.2
+  Downloaded ixgbe-driver v0.1.1
+  Downloaded aarch32-cpu v0.2.0
+  Downloaded windows-result v0.4.1
+  Downloaded cc v1.2.60
+  Downloaded hashbrown v0.15.5
+  Downloaded lazyinit v0.2.2
+  Downloaded windows-link v0.2.1
+  Downloaded aho-corasick v1.1.4
+  Downloaded volatile v0.4.6
+  Downloaded volatile v0.3.0
+  Downloaded timer_list v0.1.0
+  Downloaded bindgen v0.72.1
+  Downloaded chrono v0.4.44
+  Downloaded kspin v0.2.0
+  Downloaded x86_rtc v0.1.1
+  Downloaded wit-bindgen-rust-macro v0.51.0
+  Downloaded windows-strings v0.5.1
+  Downloaded windows-interface v0.59.3
+  Downloaded windows-implement v0.60.2
+  Downloaded wasm-bindgen-shared v0.2.118
+  Downloaded wasm-bindgen-macro v0.2.118
+  Downloaded uart_16550 v0.4.0
+  Downloaded svgbobdoc v0.3.0
+  Downloaded strum v0.27.2
+  Downloaded scopeguard v1.2.0
+  Downloaded lazy_static v1.5.0
+  Downloaded x2apic v0.5.0
+  Downloaded rustc-hash v2.1.2
+  Downloaded riscv_goldfish v0.1.1
+  Downloaded riscv-types v0.1.0
+  Downloaded itertools v0.13.0
+  Downloaded managed v0.8.0
+  Downloaded heapless v0.9.2
+  Downloaded rand_core v0.10.1
+  Downloaded num_enum v0.7.6
+  Downloaded linkme v0.3.36
+  Downloaded hashbrown v0.17.0
+  Downloaded arrayvec v0.7.6
+  Downloaded num_enum_derive v0.7.6
+  Downloaded paste v1.0.15
+  Downloaded lock_api v0.4.14
+  Downloaded multiboot v0.8.0
+  Downloaded anyhow v1.0.102
+  Downloaded arbitrary-int v2.1.1
+  Downloaded core-foundation-sys v0.8.7
+  Downloaded proc-macro-error2 v2.0.1
+  Downloaded const-str v1.1.0
+  Downloaded clang-sys v1.8.1
+  Downloaded bitflags v2.11.1
+  Downloaded bitflags v1.3.2
+  Downloaded axplat-aarch64-bsta1000b v0.4.1
+  Downloaded axcpu v0.3.1
+  Downloaded arm-gic-driver v0.17.0
+  Downloaded wasm-metadata v0.244.0
+  Downloaded shlex v1.3.0
+  Downloaded sbi-spec v0.0.7
+  Downloaded sbi-rt v0.0.3
+  Downloaded rustversion v1.0.22
+  Downloaded once_cell v1.21.4
+  Downloaded riscv v0.16.0
+  Downloaded loongArch64 v0.2.6
+  Downloaded libloading v0.8.9
+  Downloaded log v0.4.29
+  Downloaded defmt v1.0.1
+  Downloaded windows-core v0.62.2
+  Downloaded tock-registers v0.8.1
+  Downloaded spin v0.9.8
+  Downloaded rlsf v0.2.2
+  Downloaded safe-mmio v0.3.0
+  Downloaded bcm2835-sdhci v0.1.1
+  Downloaded embedded-hal v1.0.0
+  Downloaded crate_interface v0.3.0
+  Downloaded wit-bindgen-core v0.51.0
+  Downloaded strum_macros v0.27.2
+  Downloaded static_assertions v1.1.0
+  Downloaded tock-registers v0.10.1
+  Downloaded spin v0.10.0
+  Downloaded core_detect v1.0.0
+  Downloaded const_fn v0.4.12
+  Downloaded bitmaps v3.2.1
+  Downloaded bitbybit v1.4.0
+  Downloaded cfg-if v1.0.4
+  Downloaded buddy_system_allocator v0.10.0
+  Downloaded wasm-bindgen-macro-support v0.2.118
+  Downloaded wasm-bindgen v0.2.118
+  Downloaded fxmac_rs v0.2.3
+  Downloaded wit-bindgen-rust v0.51.0
+  Downloaded r-efi v6.0.0
+  Downloaded wit-bindgen v0.57.1
+  Downloaded minimal-lexical v0.2.1
+  Downloaded prettyplease v0.2.37
+  Downloaded zerocopy-derive v0.8.48
+  Downloaded wasm-encoder v0.244.0
+  Downloaded virtio-drivers v0.13.0
+  Downloaded wit-bindgen v0.51.0
+  Downloaded raw-cpuid v10.7.0
+  Downloaded x86_64 v0.15.4
+  Downloaded raw-cpuid v11.6.0
+  Downloaded js-sys v0.3.95
+  Downloaded nom v7.1.3
+  Downloaded wasip3 v0.4.0+wasi-0.3.0-rc-2026-01-06
+  Downloaded rand v0.10.1
+  Downloaded wasip2 v1.0.3+wasi-0.2.9
+  Downloaded regex v1.12.3
+  Downloaded wit-parser v0.244.0
+  Downloaded wit-component v0.244.0
+  Downloaded zerocopy v0.8.48
+  Downloaded unicode-width v0.1.14
+  Downloaded wasmparser v0.244.0
+  Downloaded smoltcp v0.12.0
+  Downloaded regex-syntax v0.8.10
+  Downloaded syn v1.0.109
+  Downloaded regex-automata v0.4.14
+  Downloaded libc v0.2.185
+  Downloaded x86 v0.52.0
+  Downloaded windows-sys v0.61.2
+[37maxconfig-gen[0m [90mconfigs/defconfig.toml /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/axplat-riscv64-qemu-virt-0.4.1/axconfig.toml  -w arch=riscv64 -w platform=riscv64-qemu-virt -o "/mnt/e/OS/arceos-axfs-trace/.axconfig.toml"[0m
+    [92;1mBuilding[0m App: shell, Arch: riscv64, Platform: riscv64-qemu-virt, App type: rust
+[37mcargo -C examples/shell build[0m [90m-Z unstable-options --target riscv64gc-unknown-none-elf --target-dir /mnt/e/OS/arceos-axfs-trace/target --release  --features "axstd/defplat axstd/log-level-warn"[0m
+   Compiling proc-macro2 v1.0.106
+   Compiling quote v1.0.45
+   Compiling unicode-ident v1.0.24
+   Compiling heck v0.5.0
+   Compiling log v0.4.29
+   Compiling bitflags v2.11.1
+   Compiling utf8parse v0.2.2
+   Compiling colorchoice v1.0.5
+   Compiling anstyle v1.0.14
+   Compiling cfg-if v1.0.4
+   Compiling anstyle-query v1.1.5
+   Compiling is_terminal_polyfill v1.70.2
+   Compiling hashbrown v0.17.0
+   Compiling strsim v0.11.1
+   Compiling equivalent v1.0.2
+   Compiling clap_lex v1.1.0
+   Compiling axerrno v0.2.2
+   Compiling toml_write v0.1.2
+   Compiling toml_datetime v0.6.11
+   Compiling winnow v0.7.15
+   Compiling memory_addr v0.4.1
+   Compiling paste v1.0.15
+   Compiling syn v1.0.109
+   Compiling axconfig v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axconfig)
+   Compiling anstyle-parse v1.0.0
+   Compiling rustversion v1.0.22
+   Compiling linkme-impl v0.3.36
+   Compiling embedded-hal v1.0.0
+   Compiling critical-section v1.2.0
+   Compiling linkme v0.3.36
+   Compiling riscv-types v0.1.0
+   Compiling unicode-width v0.1.14
+   Compiling anstream v1.0.0
+   Compiling base64 v0.13.1
+   Compiling page_table_entry v0.6.1
+   Compiling const-default v1.0.0
+   Compiling bit_field v0.10.3
+   Compiling sbi-spec v0.0.7
+   Compiling autocfg v1.5.0
+   Compiling const-str v1.1.0
+   Compiling indexmap v2.14.0
+   Compiling zerocopy v0.8.48
+   Compiling axplat-riscv64-qemu-virt v0.4.1
+   Compiling bitmap-allocator v0.2.1
+   Compiling static_assertions v1.1.0
+   Compiling percpu v0.4.0
+   Compiling heapless v0.8.0
+   Compiling clap_builder v4.6.0
+   Compiling byteorder v1.5.0
+   Compiling sbi-rt v0.0.3
+   Compiling arrayvec v0.7.6
+   Compiling lazyinit v0.2.2
+   Compiling stable_deref_trait v1.2.1
+   Compiling thiserror v2.0.18
+   Compiling bitmaps v3.2.1
+   Compiling hash32 v0.3.1
+   Compiling scopeguard v1.2.0
+   Compiling axdriver_base v0.2.0
+   Compiling num-traits v0.2.19
+   Compiling axio v0.2.1
+   Compiling axdriver v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axdriver)
+   Compiling fatfs v0.4.0 (https://github.com/rafalh/rust-fatfs?rev=4eccb50#4eccb50d)
+   Compiling lock_api v0.4.14
+   Compiling axdriver_block v0.2.0
+   Compiling cap_access v0.1.0
+   Compiling memory_set v0.4.1
+   Compiling toml_edit v0.22.27
+   Compiling spin v0.9.8
+   Compiling syn v2.0.117
+   Compiling chrono v0.4.44
+   Compiling svgbobdoc v0.3.0
+   Compiling rlsf v0.2.2
+   Compiling strum_macros v0.27.2
+   Compiling clap_derive v4.6.1
+   Compiling crate_interface v0.3.0
+   Compiling riscv-macros v0.4.0
+   Compiling axplat-macros v0.2.0
+   Compiling percpu_macros v0.4.0
+   Compiling zerocopy-derive v0.8.48
+   Compiling thiserror-impl v2.0.18
+   Compiling enumn v0.1.14
+   Compiling ctor_bare_macros v0.2.1
+   Compiling axallocator v0.2.0
+   Compiling ctor_bare v0.2.1
+   Compiling riscv v0.16.0
+   Compiling kernel_guard v0.2.0
+   Compiling axns v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axns)
+   Compiling kspin v0.2.0
+   Compiling axplat v0.4.2
+   Compiling axlog v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axlog)
+   Compiling axcpu v0.3.1
+   Compiling page_table_multiarch v0.6.1
+   Compiling clap v4.6.1
+   Compiling strum v0.27.2
+   Compiling axconfig-gen v0.2.1
+   Compiling axerrno v0.1.2
+   Compiling axalloc v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axalloc)
+   Compiling axfs_vfs v0.1.2
+   Compiling axfs_devfs v0.1.2
+   Compiling axfs_ramfs v0.1.2
+   Compiling axconfig-macros v0.2.1
+   Compiling axhal v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axhal)
+   Compiling safe-mmio v0.3.0
+   Compiling virtio-drivers v0.13.0
+   Compiling axtask v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axtask)
+   Compiling axmm v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axmm)
+   Compiling axdriver_virtio v0.2.0
+   Compiling axdriver_pci v0.2.0
+   Compiling axsync v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axsync)
+   Compiling axfs v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axfs)
+   Compiling axruntime v0.2.0 (/mnt/e/OS/arceos-axfs-trace/modules/axruntime)
+   Compiling axfeat v0.2.0 (/mnt/e/OS/arceos-axfs-trace/api/axfeat)
+   Compiling arceos_api v0.2.0 (/mnt/e/OS/arceos-axfs-trace/api/arceos_api)
+   Compiling axstd v0.2.0 (/mnt/e/OS/arceos-axfs-trace/ulib/axstd)
+   Compiling arceos-shell v0.1.0 (/mnt/e/OS/arceos-axfs-trace/examples/shell)
+    Finished `release` profile [optimized] target(s) in 49.45s
+make: Warning: File 'examples/shell/shell_riscv64-qemu-virt.elf' has modification time 135 s in the future
+[37mrust-objcopy --binary-architecture=riscv64[0m [90mexamples/shell/shell_riscv64-qemu-virt.elf --strip-all -O binary examples/shell/shell_riscv64-qemu-virt.bin[0m
+    [96;1mRunning[0m on qemu...
+[37mqemu-system-riscv64[0m [90m-m 128M -smp 1 -machine virt -bios default -kernel examples/shell/shell_riscv64-qemu-virt.bin -device virtio-blk-pci,drive=disk0 -drive id=disk0,if=none,format=raw,file=disk.img -nographic [0m
+
+OpenSBI v1.0
+   ____                    _____ ____ _____
+  / __ \                  / ____|  _ \_   _|
+ | |  | |_ __   ___ _ __ | (___ | |_) || |
+ | |  | | '_ \ / _ \ '_ \ \___ \|  _ < | |
+ | |__| | |_) |  __/ | | |____) | |_) || |_
+  \____/| .__/ \___|_| |_|_____/|____/_____|
+        | |
+        |_|
+
+Platform Name             : riscv-virtio,qemu
+Platform Features         : medeleg
+Platform HART Count       : 1
+Platform IPI Device       : aclint-mswi
+Platform Timer Device     : aclint-mtimer @ 10000000Hz
+Platform Console Device   : uart8250
+Platform HSM Device       : ---
+Platform Reboot Device    : sifive_test
+Platform Shutdown Device  : sifive_test
+Firmware Base             : 0x80000000
+Firmware Size             : 252 KB
+Runtime SBI Version       : 0.3
+
+Domain0 Name              : root
+Domain0 Boot HART         : 0
+Domain0 HARTs             : 0*
+Domain0 Region00          : 0x0000000002000000-0x000000000200ffff (I)
+Domain0 Region01          : 0x0000000080000000-0x000000008003ffff ()
+Domain0 Region02          : 0x0000000000000000-0xffffffffffffffff (R,W,X)
+Domain0 Next Address      : 0x0000000080200000
+Domain0 Next Arg1         : 0x0000000087000000
+Domain0 Next Mode         : S-mode
+Domain0 SysReset          : yes
+
+Boot HART ID              : 0
+Boot HART Domain          : root
+Boot HART ISA             : rv64imafdcsuh
+Boot HART Features        : scounteren,mcounteren,time
+Boot HART PMP Count       : 16
+Boot HART PMP Granularity : 4
+Boot HART PMP Address Bits: 54
+Boot HART MHPM Count      : 0
+Boot HART MIDELEG         : 0x0000000000001666
+Boot HART MEDELEG         : 0x0000000000f0b509

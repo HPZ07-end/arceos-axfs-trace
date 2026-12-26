@@ -1,0 +1,19 @@
+001  PS E:\OS\arceos-axfs-trace> wsl -d Ubuntu-20.04
+002  root@wsl:/mnt/e/OS/arceos-axfs-trace# mkdir -p results
+004  root@wsl:/mnt/e/OS/arceos-axfs-trace# rustup update stable
+015    stable-x86_64-unknown-linux-gnu updated - rustc 1.101.0 (4fe83d837 2026-12-22) (from rustc 1.99.0 (b940084d7 2026-09-28))
+019  root@wsl:/mnt/e/OS/arceos-axfs-trace# cargo +stable install cargo-axplat --version 0.4.10 --locked
+107      Finished `release` profile [optimized] target(s) in 25.57s
+109     Installed package `cargo-axplat v0.4.10` (executable `cargo-axplat`)
+111  root@wsl:/mnt/e/OS/arceos-axfs-trace# cargo axplat --version
+112  cargo-axplat 0.4.10
+113  root@wsl:/mnt/e/OS/arceos-axfs-trace# make ARCH=riscv64 A=examples/shell BLK=y run \
+114  >     2>&1 | tee results/qemu-baseline.log
+435      Finished `release` profile [optimized] target(s) in 49.45s
+436  make: Warning: File 'examples/shell/shell_riscv64-qemu-virt.elf' has modification time 135 s in the future
+437  rust-objcopy --binary-architecture=riscv64 examples/shell/shell_riscv64-qemu-virt.elf --strip-all -O binary examples/shell/shell_riscv64-qemu-virt.bin
+439  qemu-system-riscv64 -m 128M -smp 1 -machine virt -bios default -kernel examples/shell/shell_riscv64-qemu-virt.bin -device virtio-blk-pci,drive=disk0 -drive id=disk0,if=none,format=raw,file=disk.img -nographic
+441  OpenSBI v1.0
+462  Runtime SBI Version       : 0.3
+483  Boot HART MIDELEG         : 0x0000000000001666
+484  Boot HART MEDELEG         : 0x0000000000f0b509
