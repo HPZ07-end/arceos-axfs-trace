@@ -43,7 +43,8 @@ cmd=(qemu-system-riscv64 -m 128M -smp 1 -machine virt -bios "$fw"
 if [[ $app == shell ]]; then
     RESULT_DIR="$dest" python3 scripts/axfs-shell.py "${cmd[@]}"
 else
-    timeout 480 "${cmd[@]}" | tee "$dest/experiment.log"
+    # Keep -nographic in the terminal's foreground process group for serial I/O.
+    timeout --foreground 480 "${cmd[@]}" | tee "$dest/experiment.log"
     grep -q '^AXFS_DONE' "$dest/experiment.log"
     python3 scripts/axfs-check.py "$dest"
 fi
